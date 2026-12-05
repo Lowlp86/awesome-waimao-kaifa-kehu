@@ -137,6 +137,7 @@ Google Maps │    (必验证!)        WhatsApp 触达        CRM 接住跟进
 - **[Lemlist](https://www.lemlist.com)** — 主打**个性化**（自动插入定制图片/视频、多渠道序列），适合走「少而精、高度定制」路线而不是海发的人。
 - **[Reply.io](https://reply.io)** — 多渠道销售触达（邮件 + LinkedIn + 电话）老牌选手，AI 功能加得早，序列管理成熟。
 - **[Hunter.io](https://hunter.io)** — ⭐ 找企业邮箱 + 验证，免费额度够小团队，浏览器插件好使。深度找人不如 Apollo/Snov，但「补一个邮箱、验一下真假」它顺手又靠谱。
+- **[FairValid](https://fairvalid.com/)** — 单条/批量邮箱验证，可走网页、REST API 或 MCP；需账号，工作区每月共享 300 免费积分，超出需付费，验证结果不保证邮件送达或回复。
 - **[Snov.io](https://www.snov.io)** — 找邮箱 + 验证 + 冷邮件序列一体，性价比高，常被当 Hunter + 轻量发信工具的合体平替。
 - **[NeverBounce](https://neverbounce.com)** / **[ZeroBounce](https://www.zerobounce.net/)** — ⭐ 老牌邮箱验证服务，**发信前先洗一遍名单**，把无效/陷阱邮箱（spam trap）剔掉，能实打实救你的发件域名声誉。
 - **[MillionVerifier](https://www.millionverifier.com/)** — ⭐ 专门给大批量名单洗邮箱的高性价比选择，单价远低于老牌大厂，适合几万条名单发前全量过筛。
