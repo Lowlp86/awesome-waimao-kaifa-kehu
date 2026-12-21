@@ -156,6 +156,7 @@ Google Maps │    (必验证!)        WhatsApp 触达        CRM 接住跟进
 - **[Leadfeeder（现属 Dealfront）](https://www.leadfeeder.com)** — ⭐ **识别访问过你官网但没留资的公司**（基于企业 IP 反查），把「来看了没说话」的潜在客户挖出来主动跟进。对官网有一定流量的外贸站特别有用；它识别的是「公司」不是「具体某个人」，预期别错位。
 - **[RB2B](https://www.rb2b.com/)** — 主打**美国访客个人级识别**（能把部分匿名美国访客匹配到 LinkedIn 主页并推到 Slack）。优点是颗粒度细、有免费档；**局限很明确：只适合做美国市场**，欧洲因 GDPR 不能用。
 - **[HubSpot Breeze Intelligence（原 Clearbit）](https://www.hubspot.com/products/artificial-intelligence)** — ⚠️ **更新提示**：原独立产品 Clearbit 已被 HubSpot 彻底整合为 Breeze Intelligence，不再单独售卖。如果你本来就用 HubSpot CRM，Core Seat 已含基础数据补全很省事；不是 HubSpot 用户就别考虑它，改用 Apollo / Clay。
+- **[ReMynd](https://remyndai.com)** — macOS 桌面应用，为你和你的 AI Agent 提供本地照相记忆。捕获当前窗口并在 Mac 本地进行语音转录，默认保存在你的电脑上。
 
 ---
 
