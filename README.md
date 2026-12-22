@@ -124,6 +124,10 @@ flowchart LR
 - **[Eurostat Easy Comext](https://ec.europa.eu/eurostat/comext/newxtweb/)**：欧盟官方细分贸易库，查欧盟各国进口来源最权威，界面较老。
 - **[USA Trade Online](https://usatradeonline.census.gov/)**：美国人口普查局官方进出口统计门户。
 
+### 搜索需求参考（第三方）
+
+- **[Google Trends Scraper](https://apify.com/orbots/google-trends-scraper)**：一次查一批产品词在多个国家的谷歌搜索走势和淡旺季，可导出 CSV 或 Excel，选市场时可以和 Trade Map、UN Comtrade 对照着看。短板：关键词查询只给 0 到 100 的相对热度，每个国家分开计算，不能直接拿两国的数值比大小；不是搜索量，也不给公司名。只查几个词的话，用免费的 Google Trends 网页就够了。需注册 Apify 账号，按量付费（Apify 免费套餐每月含 $5 额度）。
+
 ---
 
 ## 3. 获客自动化、地图抓取、多源补全与 AI 背调 · Scraping & Automation
