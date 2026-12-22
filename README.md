@@ -137,6 +137,7 @@ flowchart LR
 - **[n8n](https://n8n.io)**：开源、可自托管的工作流引擎。自托管 Community 版免费，云端 Starter €20/月（年付）。数据在自己手里、能直接串 Apify / Firecrawl / 大模型，适合懂一点技术的团队压低 SaaS 成本。
 - **[Apify](https://apify.com/)**：现成爬虫市场（Actors），一键抓 Google Maps 商家、展会参展商目录和黄页。免费档每月 $5 额度，Starter $19/月，多数 Actor 按抓取事件计费。
 - **[Outscraper](https://outscraper.com/)**：专攻 Google Maps 批量导出（按国家/城市/关键词抓当地批发商、经销商电话和官网），按量付费无月费，每月前 500 家免费，之后 $3/千条（10 万条以上 $1/千条）。
+- **[ScrapingRabbit](https://scrapingrabbit.com/apis/google-maps-business-search)**：公开网页数据 API，按「品类 + 城市」搜 Google Maps 商家，返回名称、地址、评分以及商家公开的电话和官网；同一个 key 还能查 Yelp 商家和网站流量。适合会调 API 或自托管 n8n 的团队。注册送 1,000 credits（一次性，不绑卡），每次搜索 10 credits，付费 Starter $19/月（100,000 credits）。缺点：每次搜索只返回约 20 家且不能翻页，要按城市和品类拆关键词；地图结果只有 JSON，不含邮箱和联系人，需另接找邮箱工具。
 - **[Firecrawl](https://www.firecrawl.dev/)**：把买家官网转成干净 Markdown 供大模型做背调。免费 1,000 credits/月，Hobby $19/月（年付 $16）。**重要提醒：v1 API 已于 2026-12-17 永久关闭（返回 410），n8n 请使用官方节点并切换至 `/v2` 接口。**
 - **[Exa](https://exa.ai/)**：语义搜索引擎，可按「找和现有大客户相似的公司」做探索。免费 $10/月额度，Search $4/千次请求起。
 - **[Make](https://www.make.com)**：可视化自动化平台。计费单位已从 operations 改名为 **credits**，免费 1,000 credits/月，Core $12/月起（年付）；调用自带 AI 模块会消耗更多 credits。
