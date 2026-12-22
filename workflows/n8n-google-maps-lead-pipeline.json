@@ -1,0 +1,170 @@
+{
+  "name": "Foreign Trade Lead Pipeline (Google Maps -> Firecrawl v2 -> Verify)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "manual-trigger",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [220, 300]
+    },
+    {
+      "parameters": {
+        "values": {
+          "string": [
+            {
+              "name": "search_query",
+              "value": "industrial valve distributor Texas"
+            },
+            {
+              "name": "apify_token",
+              "value": "YOUR_APIFY_API_TOKEN"
+            },
+            {
+              "name": "firecrawl_api_key",
+              "value": "YOUR_FIRECRAWL_API_KEY"
+            },
+            {
+              "name": "millionverifier_api_key",
+              "value": "YOUR_MILLIONVERIFIER_API_KEY"
+            }
+          ]
+        }
+      },
+      "id": "set-config",
+      "name": "Set Config",
+      "type": "n8n-nodes-base.set",
+      "typeVersion": 3.4,
+      "position": [440, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "=https://api.apify.com/v2/acts/compass~crawler-google-places/run-sync-get-dataset-items?token={{ $json.apify_token }}",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"searchStringsArray\": [\"{{ $json.search_query }}\"],\n  \"maxCrawledPlacesPerSearch\": 20,\n  \"language\": \"en\"\n}",
+        "options": {}
+      },
+      "id": "apify-gmaps",
+      "name": "Apify Google Maps Search",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [680, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{ $json.website }}",
+              "operation": "isNotEmpty"
+            }
+          ]
+        }
+      },
+      "id": "filter-has-website",
+      "name": "Filter Has Website",
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2,
+      "position": [900, 300]
+    },
+    {
+      "parameters": {
+        "method": "POST",
+        "url": "https://api.firecrawl.dev/v2/scrape",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Authorization",
+              "value": "=Bearer {{ $('Set Config').item.json.firecrawl_api_key }}"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={\n  \"url\": \"{{ $json.website }}\",\n  \"formats\": [\"markdown\"],\n  \"onlyMainContent\": true\n}",
+        "options": {
+          "batching": {
+            "batch": {
+              "batchSize": 5,
+              "batchInterval": 2000
+            }
+          }
+        }
+      },
+      "id": "firecrawl-v2-scrape",
+      "name": "Firecrawl v2 Scrape Website",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1140, 300]
+    },
+    {
+      "parameters": {
+        "jsCode": "const results = [];\nfor (const item of $input.all()) {\n  const md = item.json.data?.markdown || '';\n  const matches = md.match(/[a-zA-Z0-9._%+-]+@[a-zA-Z0-9.-]+\\.[a-zA-Z]{2,}/g) || [];\n  const uniqueEmails = [...new Set(matches.map(e => e.toLowerCase()))].filter(e => !e.endsWith('.png') && !e.endsWith('.jpg'));\n  results.push({\n    json: {\n      url: item.json.data?.metadata?.sourceURL || '',\n      title: item.json.data?.metadata?.title || '',\n      primary_email: uniqueEmails[0] || '',\n      all_emails: uniqueEmails,\n      markdown_excerpt: md.slice(0, 1500)\n    }\n  });\n}\nreturn results;"
+      },
+      "id": "extract-emails",
+      "name": "Extract Emails & Excerpt",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [1380, 300]
+    },
+    {
+      "parameters": {
+        "conditions": {
+          "string": [
+            {
+              "value1": "={{ $json.primary_email }}",
+              "operation": "isNotEmpty"
+            }
+          ]
+        }
+      },
+      "id": "filter-has-email",
+      "name": "Filter Has Email",
+      "type": "n8n-nodes-base.filter",
+      "typeVersion": 2,
+      "position": [1600, 300]
+    },
+    {
+      "parameters": {
+        "method": "GET",
+        "url": "=https://api.millionverifier.com/api/v3/?api={{ $('Set Config').item.json.millionverifier_api_key }}&email={{ encodeURIComponent($json.primary_email) }}",
+        "options": {}
+      },
+      "id": "verify-email",
+      "name": "Verify Email (MillionVerifier)",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [1820, 300]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [[{ "node": "Set Config", "type": "main", "index": 0 }]]
+    },
+    "Set Config": {
+      "main": [[{ "node": "Apify Google Maps Search", "type": "main", "index": 0 }]]
+    },
+    "Apify Google Maps Search": {
+      "main": [[{ "node": "Filter Has Website", "type": "main", "index": 0 }]]
+    },
+    "Filter Has Website": {
+      "main": [[{ "node": "Firecrawl v2 Scrape Website", "type": "main", "index": 0 }]]
+    },
+    "Firecrawl v2 Scrape Website": {
+      "main": [[{ "node": "Extract Emails & Excerpt", "type": "main", "index": 0 }]]
+    },
+    "Extract Emails & Excerpt": {
+      "main": [[{ "node": "Filter Has Email", "type": "main", "index": 0 }]]
+    },
+    "Filter Has Email": {
+      "main": [[{ "node": "Verify Email (MillionVerifier)", "type": "main", "index": 0 }]]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  }
+}
