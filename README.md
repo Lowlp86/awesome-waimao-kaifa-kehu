@@ -311,6 +311,7 @@ flowchart LR
 - **[OpenCorporates](https://opencorporates.com/)**：全球公司注册主体公开检索，核对买家法定名称、注册地和存续状态。
 - **[UK Companies House](https://find-and-update.company-information.service.gov.uk/)**：英国官方企业登记免费查询，可直接看董事名单和公开年报。
 - **[GLEIF LEI Search](https://search.gleif.org/)**：全球法人识别码免费检索，适合核对跨国大买家的真实主体与注册地址。
+- **[外贸询盘真假检测](https://modalcube.com/tools/xunpan-yanzhen)**：免费中文在线工具，粘贴询盘正文和签名，快速核对发件邮箱、公司官网和域名注册时间，排查可疑链接、索样运费和收款变更等风险信号并生成英文追问回复。局限：仅作邮件级初筛，不能核验企业真实工商存续与偿付能力，涉及账期或大额交易仍需配合上述官方库和中信保核实，粘贴前建议脱敏。
 
 **四条核验底线：**
 1. **核对域名与邮箱**：只认对方官网同域名企业邮箱，警惕字母替换的相似钓鱼域名；
@@ -342,12 +343,13 @@ flowchart LR
 - 页面看不到真实产品参数、资质文件或清晰的询盘入口；
 - 表单必填项过多吓跑买家，或者没配反垃圾验证（如 [Cloudflare Turnstile](https://www.cloudflare.com/products/turnstile/)）导致每天收满垃圾广告。
 
-我自己的外贸站之前找 [模酷 ModalCube](https://modalcube.com) 重做过，手机端加载速度和跑分提升明显，有建站需求可以直接联系他们（微信 **gav1nq**）。
+开跑批量获客前，先做四项基础体检：
+1. 用 **[PageSpeed Insights](https://pagespeed.web.dev/)** 测移动端跑分（目标 80+）；
+2. 用 **[外贸网站 SEO 和 GEO 检测](https://modalcube.com/check)** 核对官网当前的海外可见度，自动生成 25 个买家词和采购问题，一次看清谷歌前 10、必应/雅虎排名以及 ChatGPT、Gemini、Copilot 推荐实测（自动词包适合做基线体检，细分子品类需结合 GSC 人工补词）；
+3. 把准备放进开发信的产品页放进 **[外贸产品页询盘诊断](https://modalcube.com/tools/chanpinye-xunpan)** 过一遍规格、认证、起订量、交期和询价表单缺口，参考给出的英文改稿（基于公开页面静态分析，需配合 GA4 或 Clarity 看真实访客行为）；
+4. 用手机走一遍从产品页到提交询盘的完整流程，必填项控制在 3–4 项（姓名、公司邮箱/WhatsApp、需求简述）。
 
-开跑批量获客前，先做三项基础体检：
-1. 用 [PageSpeed Insights](https://pagespeed.web.dev/) 测移动端跑分（目标 80+）；
-2. 用手机走一遍从产品页到提交询盘的完整流程；
-3. 表单必填项控制在 3–4 项（姓名、公司邮箱/WhatsApp、需求简述）。
+我自己的外贸站之前找 [模酷 ModalCube](https://modalcube.com) 重做过，手机端加载速度和跑分提升明显，有建站需求可以直接联系他们（微信 **gav1nq**）。
 
 ---
 
@@ -365,7 +367,7 @@ flowchart LR
 
 ### 可直接导入的 n8n 工作流骨架
 
-- **[`workflows/n8n-google-maps-lead-pipeline.json`](workflows/n8n-google-maps-lead-pipeline.json)**：一条最小可用的海外线下买家开发流水线骨架（Apify 抓 Google Maps 商家 → Firecrawl `/v2` 提取买家官网 Markdown → HTTP 验证邮箱 → 写入待发名单）。导入 n8n 后填入你的 API Key 和关键词即可按品类调整。
+- **[`workflows/n8n-google-maps-lead-pipeline.json`](workflows/n8n-google-maps-lead-pipeline.json)**：一条最小可用的海外线下买家开发流水线骨架（Apify 抓 Google Maps 商家 → Firecrawl `/v2` 提取买家官网 Markdown → HTTP 验证邮箱 → 写入待发名单）。导入说明与发信前自查步骤见 **[`workflows/README.md`](workflows/README.md)**。
 
 ### 可复制表格字段模板
 
@@ -424,6 +426,7 @@ Google 官方 FAQ 明确写明，这套 5,000 封/天批量发件人指南仅针
 
 - **[LinkedIn Sales Solutions Resource Center](https://business.linkedin.com/sell/resources)**：LinkedIn 官方销售与社交获客资料。
 - **[Google SEO Starter Guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide)**：官方搜索基础指南，配合修好承接落地页。
+- **[网站 SEO 排名查询](https://modalcube.com/tools/seo-paiming)**：免付费订阅的快速排名抽查工具，输入官网即可查海外买家常搜词在谷歌前 30 名、必应和雅虎前 10 名的自然排名与同行独立站（适合初步摸底，长期监测仍需配 Google Search Console）。
 - **[TikTok Ads Help Center](https://ads.tiktok.com/resources/)**：短视频与信息流线索广告官方文档。
 - **[OWASP ASVS](https://asvs.owasp.org/)**：落地页涉及表单、文件上传或 CRM 接口时的基础安全检查标准。
 - **[FactoryBase](https://factorybase.ai)**：面向海外买家的中国供应商尽调档案库，由平台基于公开数据整理，支持买家免费查询和 MCP 接入；工厂认证审核为付费服务。
