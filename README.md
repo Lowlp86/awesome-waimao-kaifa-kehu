@@ -214,6 +214,7 @@ flowchart LR
 - **[Hunter.io](https://hunter.io)**：查企业邮箱 + 验证 + 轻量发信。免费 50 credits/月（仅接 1 邮箱，适合零星查人），Starter $49/月（年付 $34，2,000 credits）。
 - **[Snov.io](https://snov.io)**：找邮箱 + 验证 + 发信 + 轻量 CRM。免费试用每月 50 credits，Starter $49/月（年付 $36.75），LinkedIn 自动化另加 $69/槽位/月。
 - **[Mailmeteor](https://mailmeteor.com)**：Gmail / Google Sheets 轻量邮件合并。免费 50 封/天，Starter $5.99/用户/月，Premium $17.99/月才含自动跟进；**终身版已于 2024-12 停售**。
+- **[FirstSales](https://firstsales.io/)**：AI 辅助撰写冷邮件 + 多邮箱发送 + 21 天预热 + 邮箱健康评分，所有套餐不限邮箱和团队人数，另有 REST API 与 CLI。$29/月起（年付折合 $23/月），$1 试用 3 天。适合邮箱多、团队多人协作的外贸公司。**局限：无永久免费档；各项操作按积分计费，用量大时要另算充值；新邮箱需走完 21 天预热才能满量发送。**
 
 **常规邮箱验证（发信前必洗，把退信率压在 2% 以下）：**
 - **[MillionVerifier](https://www.millionverifier.com/)**：大批量名单的高性价比选择。$39/1 万条、$149/10 万条、$449/100 万条，credits 永不过期（定价直接看首页）。
