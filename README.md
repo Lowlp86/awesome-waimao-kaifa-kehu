@@ -242,6 +242,7 @@ flowchart LR
 - **[HubSpot CRM](https://www.hubspot.com)**：免费版即可管联系人、跟进记录和销售管道，小团队起步够用；付费高级功能价格上升快。
 - **[Pipedrive](https://www.pipedrive.com)**：界面直观，专注推进商机阶段，适合 SOHO 和中小外贸团队。
 - **[Zoho CRM](https://www.zoho.com/crm/)**：性价比高、办公套件全，缺点是设置项多、上手稍繁琐。
+- **[CRMForAgents.ai](https://crmforagents.ai/)**：面向 AI 销售代理与自动化 GTM 工作流的 AI 原生 CRM，支持 API 与代理自主更新线索、跟进记录和销售管道。
 
 ### 网站访客识别与数据补全
 
