@@ -368,6 +368,8 @@ flowchart LR
 ### 可直接导入的 n8n 工作流骨架
 
 - **[`workflows/n8n-google-maps-lead-pipeline.json`](workflows/n8n-google-maps-lead-pipeline.json)**：一条最小可用的海外线下买家开发流水线骨架（Apify 抓 Google Maps 商家 → Firecrawl `/v2` 提取买家官网 Markdown → HTTP 验证邮箱 → 写入待发名单）。导入说明与发信前自查步骤见 **[`workflows/README.md`](workflows/README.md)**。
+- **[n8n-apify-b2b-workflows（SEC EDGAR Form D 美国融资企业线索模板）](https://github.com/dvqn-neyugn/n8n-apify-b2b-workflows)**（MIT 开源）：面向开发美国刚融资企业客户的 B2B 团队，仅用 n8n 内置节点定时拉取美国 SEC 官方 Form D/D-A XML 公告、过滤 VC/PE 基金并按 `accessionNumber` 去重写入 Google Sheets 与 Slack/Telegram；依赖 Apify 账号（免费档含 $5/月额度，超额按抓取事件计费）。已知局限：仅覆盖在美国 SEC 递交 Form D 的企业，且原始公告不含高管邮箱，需配合官网背调与多源邮箱补全工具二次找人。
+
 
 ### 可复制表格字段模板
 
