@@ -91,6 +91,7 @@ flowchart LR
 - **[PhantomBuster](https://phantombuster.com)**：老牌多平台抓取与自动化工具。套餐已调整为 Start $69/月、Grow $159/月、Scale $439/月（年付 $56 / $128 / $352），试用 14 天后转受限免费版。能力强，但配置过猛极易触发限号。
 - **[STACKED（原 Dux-Soup）](https://www.dux-soup.com)**：2026 年 9 月改名并停售原有 Chrome 插件套餐，改为桌面应用与云端版本。本地版 $55/席位/月，云端版 $99/席位/月（年付 $41.25 / $74.17），14 天试用后无免费版。不再依赖浏览器插件，但价格远高于旧插件且仍有违约风险。
 - **[Waalaxy](https://www.waalaxy.com)**：LinkedIn 加邮件多渠道序列。2026-07-01 起下架 Chrome 插件转为纯云端。年付折合 €19 / €49 / €69/用户/月，月付 €39 / €99 / €139/用户/月，导入名单和发起活动均需付费。操作省心，但同样违反 LinkedIn 用户协议。
+- **[LinkedCamp](https://www.linkedcamp.com)**：LinkedIn 加邮件多渠道序列，带统一收件箱、线索管理和客户报表，并提供远程 MCP 服务器，可在 ChatGPT、Claude 里直接操作。$79/月起，适合同时管理多个客户账号的代运营团队。缺点是没有免费版，API 和 MCP 需要 Pro 或 Agency 套餐；属于第三方自动化工具，账号受限风险由用户自担。
 - **[SalesQL](https://salesql.com)**：从轻插件扩展成了 185M+ 档案数据库和邮件群发平台。免费 50 credits/月，Basic $39/月起，1 credit 可同时解锁邮箱、电话和公司信息。
 
 ### 2026 LinkedIn 实操与风控要点
