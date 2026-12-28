@@ -151,6 +151,7 @@ flowchart LR
 - **[FullEnrich](https://www.fullenrich.com/pricing)**：接 20+ 数据源，所有套餐**不限用户数**，带 API 与 MCP。500 credits $29/月，1,000 credits $55/月（年付 $49），工作邮箱 1 credit、手机号 10 credits，未找到不扣费。缺点：单条 credit 成本略高。
 - **[Findymail](https://www.findymail.com/pricing)**：找邮箱与验证一体（含 catch-all 验证），提供 API 和 MCP，官方承诺退信率高于 5% 退还 credits。起步 $99/月（Individual 或 5,000 Finder + 5,000 验证 credits）。缺点：起步价偏高，手机号查找不覆盖欧盟。
 - **[LeadMagic](https://leadmagic.io/pricing)**：偏 API 与开发者向，Basic 补全档 $49.99/月（2,000 credits），Essential $99/月（5,000 credits），找邮箱 1 credit、**邮箱验证仅 0.25 credit**，大批量跑接口划算。缺点：不退款，逾期会立即暂停 API。
+- **[Airscale](https://airscale.io)**：B2B 找客户与数据补全平台，用 30+ 数据源做 Waterfall 补全（工作邮箱、手机号、个人邮箱、反向查询），并提供找人/找公司、AI 背调（Airsearch）、API 与远程 MCP（45 个工具，Streamable HTTP）。起步 Starter $49/月（4,000 credits），Pro $99/月（12,000 credits），有 14 天免费试用；所有套餐不限用户数，credits 可结转且不过期。缺点：没有长期免费档，14 天试用结束后需付费；本身不做冷邮件发信，开发信仍需配合专门的发信工具。
 
 ### 信号驱动与 AI SDR：外贸团队先看清现实再买单
 
