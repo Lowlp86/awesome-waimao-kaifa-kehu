@@ -123,6 +123,7 @@ flowchart LR
 - **[World Bank WITS](https://wits.worldbank.org/)**：世界银行贸易统计，按 HS6 看目标国进口来源结构（自定义查询需免费注册，数据有一定滞后）。
 - **[Eurostat Easy Comext](https://ec.europa.eu/eurostat/comext/newxtweb/)**：欧盟官方细分贸易库，查欧盟各国进口来源最权威，界面较老。
 - **[USA Trade Online](https://usatradeonline.census.gov/)**：美国人口普查局官方进出口统计门户。
+- **[各国官方贸易统计网站对照（TradeInt）](https://tradeint.io/sources/)**：按国家列出官方统计网站能查到几位编码、从哪年开始、要不要注册、有没有公司名，适合第一次查某国数据、不知道该去哪个官网的人。免费，不用注册。缺点：只有英文；只是说明和官网链接，不能直接查数；只收了一部分国家，没有越南、印尼、马来西亚。
 
 ---
 
