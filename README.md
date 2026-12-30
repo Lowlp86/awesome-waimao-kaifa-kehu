@@ -242,6 +242,7 @@ flowchart LR
 - **[HubSpot CRM](https://www.hubspot.com)**：免费版即可管联系人、跟进记录和销售管道，小团队起步够用；付费高级功能价格上升快。
 - **[Pipedrive](https://www.pipedrive.com)**：界面直观，专注推进商机阶段，适合 SOHO 和中小外贸团队。
 - **[Zoho CRM](https://www.zoho.com/crm/)**：性价比高、办公套件全，缺点是设置项多、上手稍繁琐。
+- **[派宝 PaibaoWork](https://www.paibaowork.com)**：面向外贸企业的 7×24 AI 询盘接待与外贸 CRM（统一收口官网对话、WhatsApp、企业邮箱询盘，含自动跟进与人工审批护栏）；支持免费体验与按月订阅（国际版 [PulseAgent](https://pulseagent.io) 提供免费 AI 搜索可见度体检与 $49/月起自助套餐），适合想把独立站流量与多渠道询盘自动转单的外贸团队；缺点是偏重外贸独立站+询盘转化链路，不包含传统 ERP 生产/仓库管理。
 
 ### 网站访客识别与数据补全
 
