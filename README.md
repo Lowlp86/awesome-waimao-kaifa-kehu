@@ -142,6 +142,7 @@ flowchart LR
 - **[Make](https://www.make.com)**：可视化自动化平台。计费单位已从 operations 改名为 **credits**，免费 1,000 credits/月，Core $12/月起（年付）；调用自带 AI 模块会消耗更多 credits。
 - **[Zapier](https://zapier.com)**：集成生态最广、门槛最低。免费 100 tasks/月，Professional $19.99/月起（年付），量大时单价高。
 - **[ZoomInfo](https://www.zoominfo.com)** / **[Lusha](https://www.lusha.com)** / **[Cognism](https://www.cognism.com)**：ZoomInfo 是北美标杆但年付门槛高；Lusha 轻量（免费 40 credits/月，Starter $49.90/月，电话 5 credits）；Cognism 主打欧洲与 GDPR 合规，需按团队报价且 **5 席起购**，不适合 1–2 人小团队。
+- **[Leadsets](https://www.leadsets.ai)**：通过 REST API 和远程 MCP 为 AI 智能体提供 B2B 联系人与公司搜索、数据补全和工作邮箱验证，适合让智能体建立潜在客户名单的销售团队；$29/月起，按固定月费收费。局限：需要 Leadsets 账号，付费方案有合理使用限额，数据目前每月更新。
 
 ### Waterfall 多源邮箱补全（单库查不到时串联查）
 
